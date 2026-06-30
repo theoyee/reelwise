@@ -1,0 +1,9 @@
+# Ignore all node_modules folders anywhere in the repository
+node_modules/
+
+# Optional
+.env
+dist/
+build/
+coverage/
+*.log
